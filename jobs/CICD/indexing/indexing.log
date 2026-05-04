@@ -1,0 +1,42 @@
+Started
+[Mon May 04 10:26:18 UTC 2026] Starting branch indexing...
+ > git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > git ls-remote --symref -- https://github.com/baskeykuna80/Boardgame.git # timeout=10
+ > git rev-parse --resolve-git-dir /var/lib/jenkins/caches/git-2b4fc015eb275175b55028efd3a7a3fb/.git # timeout=10
+Setting origin to https://github.com/baskeykuna80/Boardgame.git
+ > git config remote.origin.url https://github.com/baskeykuna80/Boardgame.git # timeout=10
+Fetching & pruning origin...
+Listing remote references...
+ > git config --get remote.origin.url # timeout=10
+ > git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > git ls-remote -h -- https://github.com/baskeykuna80/Boardgame.git # timeout=10
+Fetching upstream changes from origin
+ > git config --get remote.origin.url # timeout=10
+ > git fetch --no-tags --force --progress --prune -- origin +refs/heads/*:refs/remotes/origin/* # timeout=10
+Checking branches...
+  Checking branch DR
+      ‘Jenkinsfile’ found
+    Met criteria
+No changes detected: DR (still at 025fe79fdac66a5ddd494922d885a4341b85a327)
+  Checking branch main
+      ‘Jenkinsfile’ found
+    Met criteria
+Changes detected: main (ac5148b7892dac6cc15f28c4555ef10d2566fea3 → eff435df29f18eb9a3fe5e134c271ee3456bed72)
+Scheduled build for branch: main
+  Checking branch feature
+      ‘Jenkinsfile’ found
+    Met criteria
+No changes detected: feature (still at 47e90aa19090108e38d4082f28adbe1af1dfc46b)
+  Checking branch ppd
+      ‘Jenkinsfile’ found
+    Met criteria
+No changes detected: ppd (still at d3c4d61d46888fc5b446f5f1b6646fd3811d44b4)
+  Checking branch dev
+      ‘Jenkinsfile’ found
+    Met criteria
+No changes detected: dev (still at 2e1e7eb1fcb99d4d7c86e4caf8a14dc13a9d3eaf)
+Processed 5 branches
+[Mon May 04 10:26:19 UTC 2026] Finished branch indexing. Indexing took 0.49 sec
+Finished: SUCCESS

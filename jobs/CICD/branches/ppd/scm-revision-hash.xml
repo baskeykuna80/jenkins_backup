@@ -1,0 +1,7 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<jenkins.plugins.git.GitBranchSCMRevision plugin="git@5.10.1">
+  <head class="jenkins.plugins.git.GitBranchSCMHead">
+    <name>ppd</name>
+  </head>
+  <hash>d3c4d61d46888fc5b446f5f1b6646fd3811d44b4</hash>
+</jenkins.plugins.git.GitBranchSCMRevision>

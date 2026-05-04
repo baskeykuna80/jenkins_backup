@@ -1,0 +1,7 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<jenkins.plugins.git.GitBranchSCMRevision plugin="git@5.10.1">
+  <head class="jenkins.plugins.git.GitBranchSCMHead">
+    <name>main</name>
+  </head>
+  <hash>eff435df29f18eb9a3fe5e134c271ee3456bed72</hash>
+</jenkins.plugins.git.GitBranchSCMRevision>
